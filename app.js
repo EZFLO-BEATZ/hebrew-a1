@@ -145,7 +145,7 @@ function renderCard(c, flipped) {
     return front + '<hr>' + (ANIM.has(en) ? `<img class="anim" src="anim/${encodeURIComponent(en)}.svg" alt="">` : '')
       + `<div class="gloss">${f('English')}</div>`
       + (formRows || rootLine ? `<div class="facts">${formRows}${rootLine}</div>` : '')
-      + (table ? `<div class="tables">${conjTable('Present', PRESENT, table.present)}${table.past ? `<details class="past"><summary>Past tense</summary>${conjTable('Past', PAST, table.past)}</details>` : ''}</div>` : '')
+      + (table ? `<div class="tables">${table.present ? conjTable('Present', PRESENT, table.present) : ''}${table.past ? `<details class="past"${table.present ? '' : ' open'}><summary>Past tense</summary>${conjTable('Past', PAST, table.past)}</details>` : ''}</div>` : '')
       + example(c.f.ExampleHE, c.f.ExampleTranslit, c.f.ExampleEN, c.f.ExampleAudio);
   }
   if (c.kind === 'phrase') {
