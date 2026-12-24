@@ -19,7 +19,9 @@ function setSetting(k, on) {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // Hebrew points and cantillation, minus the punctuation in that block (maqaf, paseq, sof pasuq, nun hafukha).
 const MARKS = /[֑-ׇֽֿׁׂׅׄ]/g;
-const nq = s => SET.niqqud ? s : s.replace(MARKS, '');
+let SPELL = {}; // {voweled word: usual spelling} where dropping the marks isn't enough (שֻׁלְחָן -> שולחן)
+const HE_WORD = /[א-ת][א-ת\u0591-\u05bd\u05bf-\u05c7]*/g;
+const nq = s => SET.niqqud ? s : s.normalize('NFC').replace(HE_WORD, w => SPELL[w] ?? w).replace(MARKS, '');
 const HE_RUN = /[א-תיִ-ﭏ][֑-״יִ-ﭏ]*(?:[\s\-־'"׳״]+[א-תיִ-ﭏ][֑-״יִ-ﭏ]*)*/g;
 const HE = t => `<span lang="he" dir="rtl">${esc(nq(String(t)))}</span>`;
 function heText(s) { // plain text -> escaped HTML with every Hebrew run in an RTL span
@@ -430,7 +432,8 @@ function menuView() {
     return;
   }
   const list = url => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
-  const [anim, audio] = await Promise.all([list('anim/index.json'), list('audio/index.json')]);
+  const [anim, audio, spell] = await Promise.all([list('anim/index.json'), list('audio/index.json'), list('spelling.json')]);
+  SPELL = spell;
   ANIM = new Set(anim);
   AUDIO = new Set(Array.isArray(audio) ? audio : Object.values(audio)); // {spoken text: file} or [file]
   addEventListener('hashchange', render);
