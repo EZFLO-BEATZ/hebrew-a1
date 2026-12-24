@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3e78">
+<meta name="color-scheme" content="light dark">
+<title>Credits and licences · Hebrew A1</title>
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f5f6fa; --surface: #fff; --text: #1a2133; --muted: #636b80; --line: #e2e5ee;
+    --accent: #1f3e78; --link: #2850a0; --gold: #b8801a; --chip: #eaeefa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1320; --surface: #181d2d; --text: #e6e9f2; --muted: #98a0b5; --line: #2a3045;
+      --accent: #8fb0f0; --link: #9dbbf5; --gold: #f2b544; --chip: #232a42;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 16px 18px 48px; }
+  .back {
+    display: inline-flex; align-items: center; gap: 6px; padding: 8px 0; min-height: 44px;
+    color: var(--link); text-decoration: none; font-weight: 600;
+  }
+  .back::before { content: "‹"; font-size: 1.6em; line-height: 1; margin-top: -3px; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 8px 0 6px; }
+  .lede { color: var(--muted); margin: 0 0 22px; }
+  section {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 16px 18px; margin: 0 0 14px;
+  }
+  h2 {
+    font-size: .8rem; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px;
+  }
+  .item + .item { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 14px; }
+  h3 { font-size: 1.05rem; margin: 0 0 4px; }
+  p { margin: 4px 0; }
+  .lic {
+    display: inline-block; font-size: .78rem; font-weight: 600; color: var(--accent);
+    background: var(--chip); border-radius: 999px; padding: 2px 10px; margin: 2px 4px 4px 0;
+    text-decoration: none;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  .cite { font-size: .9rem; color: var(--muted); }
+  .purpose { border-left: 4px solid var(--gold); }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 22px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./#menu">Back</a>
+  <h1>Credits and licences</h1>
+  <p class="lede">Hebrew A1 is built from open data and open-source software. Thank you to everyone who made them.</p>
+
+  <section class="purpose">
+    <h2>About this app</h2>
+    <p>A personal, non-commercial study tool for learning Modern Hebrew to CEFR A1. It is not affiliated with or endorsed by any of the projects below.</p>
+  </section>
+
+  <section>
+    <h2>Words and sentences</h2>
+
+    <div class="item">
+      <h3>Wiktionary, via Wiktextract and kaikki.org</h3>
+      <p>Vowel marks (niqqud), inflections, gender, roots and binyanim come from <a href="https://en.wiktionary.org/">Wiktionary</a> contributors, extracted by <a href="https://github.com/tatuylonen/wiktextract">Wiktextract</a> and published at <a href="https://kaikki.org/">kaikki.org</a>. Adapted for this app.</p>
+      <a class="lic" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+      <a class="lic" href="https://www.gnu.org/licenses/fdl-1.3.html">GFDL</a>
+      <p class="cite">Tatu Ylonen. “Wiktextract: Wiktionary as Machine-Readable Structured Data.” <i>Proceedings of the 13th Conference on Language Resources and Evaluation (LREC 2022)</i>, pp. 1317–1325, Marseille, 2022. See <a href="https://en.wiktionary.org/wiki/Wiktionary:Copyrights">Wiktionary’s copyright page</a>.</p>
+    </div>
+
+    <div class="item">
+      <h3>FrequencyWords by Hermit Dave</h3>
+      <p>Word-frequency ranks for Hebrew, built from the OpenSubtitles 2018 corpus (<a href="https://opus.nlpl.eu/">OPUS</a>). From <a href="https://github.com/hermitdave/FrequencyWords">github.com/hermitdave/FrequencyWords</a>.</p>
+      <a class="lic" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+    </div>
+
+    <div class="item">
+      <h3>Tatoeba</h3>
+      <p>Example sentences and translations from <a href="https://tatoeba.org/">tatoeba.org</a>, written by its contributors. Each sentence keeps its Tatoeba id, so its author and history can be found at <code>tatoeba.org/sentences/show/&lt;id&gt;</code>.</p>
+      <a class="lic" href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 FR</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>The voice</h2>
+
+    <div class="item">
+      <h3>Piper voice <code>he_IL-noa-medium</code></h3>
+      <p>All Hebrew audio was pre-recorded with the community Piper voice “noa” by <a href="https://huggingface.co/thewh1teagle">thewh1teagle</a>, from <a href="https://huggingface.co/thewh1teagle/piper-he-noa">huggingface.co/thewh1teagle/piper-he-noa</a>, run with <a href="https://github.com/OHF-Voice/piper1-gpl">Piper</a>.</p>
+      <a class="lic" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+    </div>
+
+    <div class="item">
+      <h3>Dicta vowel tool</h3>
+      <p>Vowel marks on example sentences were added with Dicta's <a href="https://huggingface.co/dicta-il/dictabert-large-char-menaked">dictabert-large-char-menaked</a> (CC BY 4.0, <a href="https://dicta.org.il">Dicta</a>) and then checked against Wiktionary forms.</p>
+      <a class="lic" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+    </div>
+
+    <div class="item">
+      <h3>Phonikud</h3>
+      <p>Hebrew text to IPA (grapheme-to-phoneme) conversion, from <a href="https://github.com/thewh1teagle/phonikud">github.com/thewh1teagle/phonikud</a>.</p>
+      <a class="lic" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      <p class="cite">Yakov Kolani, Maxim Melichov, Cobi Calev and Morris Alper. “Phonikud: Overcoming Phonetic Underspecification for Hebrew Text-To-Speech.” <a href="https://arxiv.org/abs/2506.12311">arXiv:2506.12311</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Software</h2>
+
+    <div class="item">
+      <h3><a href="https://github.com/Stuk/jszip">JSZip</a></h3>
+      <p>Reads the deck file in the browser.</p>
+      <a class="lic" href="https://github.com/Stuk/jszip/blob/main/LICENSE.markdown">MIT or GPLv3 (dual)</a>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/sql-js/sql.js">sql.js</a></h3>
+      <p>SQLite compiled to WebAssembly. SQLite itself is in the public domain.</p>
+      <a class="lic" href="https://github.com/sql-js/sql.js/blob/master/LICENSE">MIT</a>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/kerrickstaley/genanki">genanki</a></h3>
+      <p>Builds the Anki deck.</p>
+      <a class="lic" href="https://github.com/kerrickstaley/genanki/blob/main/LICENSE.txt">MIT</a>
+    </div>
+  </section>
+
+  <footer>Licences link to their full texts. Changes were made to adapt the data for study.</footer>
+</main>
+</body>
+</html>
