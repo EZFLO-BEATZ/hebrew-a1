@@ -1,5 +1,5 @@
 // Offline cache. Bump CACHE whenever any file below changes so phones pick up the update.
-const CACHE = 'hebrew-a1-v6'; // keep the 'hebrew-a1-' prefix: other apps share this origin
+const CACHE = 'hebrew-a1-v7'; // keep the 'hebrew-a1-' prefix: other apps share this origin
 const FILES = ['./', 'index.html', 'app.css', 'app.js', 'apkg.js', 'manifest.webmanifest', 'attribution.html',
   'vendor/jszip.min.js', 'vendor/sql-wasm.js', 'vendor/sql-wasm.wasm', 'decks/hebrew-a1.apkg', 'anim/index.json',
   'audio/index.json', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
