@@ -105,9 +105,11 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .done p { color: var(--muted); }
 .done .btn { max-width: 240px; margin: 24px auto 0; }
 
-/* grammar practice */
+/* practice */
 .btn.practice { display: inline-block; flex: none; margin: 14px auto 0; padding: 9px 18px; background: var(--accent-soft); color: var(--accent); text-decoration: none; }
+.summary .btn.practice { display: block; }
 .practice-q { text-align: left; }
+.listen { display: block; width: 96px; height: 96px; margin: 0 auto 20px; border-radius: 50%; background: var(--accent-soft); font-size: 40px; }
 .practice-q .prompt { font-size: 15px; color: var(--muted); margin: 0 0 10px; }
 .practice-q .sent { font-size: 20px; margin: 0 0 16px; line-height: 1.5; }
 .practice-q .sent b { color: var(--accent); }
