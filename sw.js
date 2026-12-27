@@ -1,9 +1,9 @@
 // Offline cache. Bump CACHE whenever any file below changes so phones pick up the update.
 importScripts('vendor/jszip.min.js');
-const CACHE = 'hebrew-a1-v13'; // keep the 'hebrew-a1-' prefix: other apps share this origin
+const CACHE = 'hebrew-a1-v14'; // keep the 'hebrew-a1-' prefix: other apps share this origin
 const FILES = ['./', 'index.html', 'app.css', 'app.js', 'apkg.js', 'manifest.webmanifest', 'attribution.html',
   'vendor/jszip.min.js', 'vendor/sql-wasm.js', 'vendor/sql-wasm.wasm', 'decks/hebrew-a1.apkg', 'anim/index.json',
-  'audio/index.json', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
+  'audio/index.json', 'practice/vocab.json', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 const list = async url => { const x = await (await fetch(url)).json(); return Array.isArray(x) ? x : Object.values(x); };
 // GitHub Pages refuses (429) a phone that asks for a thousand clips one by one. So keep the clips an older
 // version saved (a clip's name is a hash of its text), and take the rest from one zip unless they are few.

@@ -173,7 +173,9 @@ const BACK = { letter: 'NameTranslit', vocab: 'English', phrase: 'English', gram
 const frontText = c => plain(c.f[FRONT[c.kind] ?? c.f._order[0]] ?? '');
 const backText = c => plain(c.f[BACK[c.kind] ?? c.f._order[1]] ?? '');
 
-// ---------- grammar practice ----------
+// ---------- practice ----------
+let TOPICS = {}; // deck id -> practice topics for a vocabulary unit, from practice/vocab.json
+const MIXED = 12; // questions in a mixed round
 function practiceOf(c) { // questions from the card's hidden Practice field (see docs/CARD_CONTRACT.md)
   try { const q = JSON.parse(c?.f.Practice || '[]'); return Array.isArray(q) ? q : []; } catch { return []; }
 }
@@ -182,8 +184,9 @@ function locate(c) { // "deckId/index" for a card, for the practice route
   return '';
 }
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-function practiceView(card) {
-  const qs = shuffle(practiceOf(card).map((q, i) => ({ ...q, _i: i }))).map(q => q.type === 'order'
+// set: { questions, title (HTML), back (label of the button that leaves the results) }
+function practiceView(set) {
+  const qs = shuffle(set.questions.map((q, i) => ({ ...q, _i: i }))).map(q => q.type === 'order'
     ? { ...q, pool: shuffle(q.tiles.map((t, k) => ({ t, k }))), placed: [] }
     : { ...q, opts: shuffle(q.options.map((o, k) => ({ o, k, fb: q.feedback?.[k] ?? '' }))) });
   const P = { i: 0, score: 0, done: false };
@@ -194,9 +197,9 @@ function practiceView(card) {
     if (!q) {
       const pct = qs.length ? Math.round(100 * P.score / qs.length) : 0;
       $app.innerHTML = head + `<div class="done"><div class="big">${pct >= 80 ? '🎉' : pct >= 50 ? '👍' : '💪'}</div>`
-        + `<h2>${P.score} / ${qs.length}</h2><p class="pct">${pct}%</p><p>${sanitize(card.f.Structure ?? '')}</p>`
-        + `<button class="btn primary" id="again">Try again</button><button class="btn" id="back">Back to the card</button></div>`;
-      $app.querySelector('#again').onclick = () => practiceView(card);
+        + `<h2>${P.score} / ${qs.length}</h2><p class="pct">${pct}%</p><p>${set.title}</p>`
+        + `<button class="btn primary" id="again">Try again</button><button class="btn" id="back">${set.back}</button></div>`;
+      $app.querySelector('#again').onclick = () => practiceView(set);
       $app.querySelector('#back').onclick = close;
     } else {
       const fbFor = k => q.opts.find(x => x.k === k)?.fb ?? '';
@@ -212,20 +215,28 @@ function practiceView(card) {
             + `<p class="he-line">${HE(q.tiles.join(' ') + (q.end ?? ''))}${sayBtn(q.audio)}</p>${after}<p>${heText(q.explain ?? '')}</p></div>`;
         } else foot = `<button class="btn primary" id="check" ${q.pool.length ? 'disabled' : ''}>Check</button>`;
       } else {
-        const opt = x => q.type === 'gap' ? HE(x.o) : q.type === 'read' ? `<span class="opt-tr">${esc(x.o)}</span>` : heText(x.o);
+        const he = q.type === 'gap' || q.type === 'reply'; // the options are Hebrew
+        const opt = x => he ? HE(x.o) : q.type === 'read' ? `<span class="opt-tr">${esc(x.o)}</span>` : heText(x.o);
         if (q.type === 'read') {
           body = `<p class="prompt">How do you read it?</p><p class="read-word">${HE(q.word ?? '')}${P.done ? sayBtn(q.audio) : ''}</p>`;
+        } else if (q.type === 'listen') { // the words stay hidden until answered, unless there is no clip to play
+          const heard = `<p class="sent he-line" dir="rtl">${HE(q.sentence)}${sayBtn(q.audio)}</p>`;
+          body = (P.done ? heard + after : hasClip(q.audio) ? `<button class="listen" data-audio="${esc(q.audio)}" aria-label="Play audio">🔊</button>` : heard)
+            + `<p class="prompt">${heText(q.question ?? '')}</p>`;
+        } else if (q.type === 'reply') {
+          body = `<p class="prompt">${heText(q.prompt ?? '')}</p>` + (q.line ? `<p class="sent he-line" dir="rtl">${HE(q.line)}${sayBtn(q.lineAudio)}</p>` : '');
         } else if (q.type === 'meaning') {
           body = `<p class="sent he-line" dir="rtl">${HE(q.sentence)}${sayBtn(q.audio)}</p>${after}<p class="prompt">${heText(q.question ?? '')}</p>`;
         } else {
           const [pre, post = ''] = String(q.sentence).split('___');
           const gap = P.done ? `<b>${esc(nq(q.options[q.answer]))}</b>` : '<span class="blank">_____</span>';
-          body = `<p class="prompt">Choose the right word</p><p class="sent he-line" dir="rtl"><span lang="he" dir="rtl">${esc(nq(pre))}${gap}${esc(nq(post))}</span>${P.done ? sayBtn(q.audio) : ''}</p>`;
+          body = `<p class="prompt">${heText(q.prompt ?? 'Choose the right word')}</p><p class="sent he-line" dir="rtl"><span lang="he" dir="rtl">${esc(nq(pre))}${gap}${esc(nq(post))}</span>${P.done ? sayBtn(q.audio) : ''}</p>`;
         }
-        body += `<div class="opts">${q.opts.map(x => `<button class="opt ${P.done ? (x.k === q.answer ? 'right' : x.k === P.pick ? 'wrong' : 'dim') : ''}" data-k="${x.k}" ${q.type === 'gap' ? 'dir="rtl"' : ''} ${P.done ? 'disabled' : ''}>${opt(x)}</button>`).join('')}</div>`;
+        body += `<div class="opts">${q.opts.map(x => `<button class="opt ${P.done ? (x.k === q.answer ? 'right' : x.k === P.pick ? 'wrong' : 'dim') : ''}" data-k="${x.k}" ${he ? 'dir="rtl"' : ''} ${P.done ? 'disabled' : ''}>${opt(x)}</button>`).join('')}</div>`;
         if (P.done) body += `<div class="feedback ${P.right ? 'right' : 'wrong'}">${P.right ? '✓ ' : '✗ '}${heText(fbFor(P.pick))}`
           + (P.right ? '' : `<p>✓ ${opt({ o: q.options[q.answer] })}: ${heText(fbFor(q.answer))}</p>`)
-          + (q.type === 'gap' ? `${after}<p class="en">${esc(q.en ?? '')}</p>` : '') + '</div>';
+          + (q.type === 'reply' ? `<p class="he-line">${HE(q.options[q.answer])}${sayBtn(q.audio)}</p>` : '')
+          + (he ? after : '') + (he || q.type === 'listen' ? `<p class="en">${esc(q.en ?? '')}</p>` : '') + '</div>';
       }
       if (P.done) foot = `<button class="btn primary" id="next">${P.i + 1 < qs.length ? 'Next' : 'See results'}</button>`;
       $app.innerHTML = `<div class="viewer">${head}<main class="card practice-q" data-q="${q._i}">${body}</main><footer class="actions">${foot}</footer></div>`;
@@ -238,10 +249,30 @@ function practiceView(card) {
       $app.querySelector('#check')?.addEventListener('click', () => finish(q.placed.map(x => x.t).join(' ') === q.tiles.join(' ')));
       $app.querySelector('#next')?.addEventListener('click', () => { P.i++; P.done = false; scrollTo(0, 0); draw(); });
       bindAudio();
+      if (q.type === 'listen' && !P.done) play(q.audio);
     }
     $app.querySelector('#close').onclick = close;
   };
   draw();
+}
+
+function topicsView(d) {
+  const row = (key, icon, title, about) => `<li><a href="#drill/${d.id}/${key}"><span class="num">${icon}</span>`
+    + `<span class="name">${esc(title)}<small>${esc(about)}</small></span><span class="chev">›</span></a></li>`;
+  $app.innerHTML = `
+    <header class="bar"><a class="icon" href="#deck/${d.id}" aria-label="Back">‹</a><h1>Practice</h1></header>
+    <ul class="list">${TOPICS[d.id].map((t, i) => row(t.id, i + 1, t.title, `${t.about} · ${t.questions.length} questions`)).join('')}
+      ${row('mixed', '🔀', 'Mixed', `${MIXED} questions from all the topics`)}</ul>`;
+}
+function drillView(d, key) {
+  const back = 'Back to the topics';
+  if (key === 'mixed') {
+    const all = TOPICS[d.id].flatMap(t => t.questions);
+    return practiceView({ get questions() { return shuffle(all).slice(0, MIXED); }, title: 'Mixed', back }); // a new pick on every try
+  }
+  const t = TOPICS[d.id].find(x => x.id === key);
+  if (!t) return topicsView(d);
+  practiceView({ questions: t.questions, title: esc(t.title), back });
 }
 
 // ---------- views ----------
@@ -252,7 +283,12 @@ function render() {
   if (view === 'deck' && S.decks.has(a)) return deckView(S.decks.get(a));
   if (view === 'browse' && S.decks.has(a)) return cardView({ mode: 'browse', deck: S.decks.get(a), i: +b || 0 });
   if (view === 'study' && (S.decks.has(a) || S.col.groups[+a?.match(/^g(\d+)$/)?.[1]])) return studyView(a);
-  if (view === 'practice' && S.decks.has(a) && practiceOf(S.decks.get(a).cards[+b]).length) return practiceView(S.decks.get(a).cards[+b]);
+  if (view === 'practice' && S.decks.has(a) && practiceOf(S.decks.get(a).cards[+b]).length) {
+    const c = S.decks.get(a).cards[+b];
+    return practiceView({ questions: practiceOf(c), title: sanitize(c.f.Structure ?? ''), back: 'Back to the card' });
+  }
+  if (view === 'topics' && S.decks.has(a) && TOPICS[a]) return topicsView(S.decks.get(a));
+  if (view === 'drill' && S.decks.has(a) && TOPICS[a]) return drillView(S.decks.get(a), b);
   if (view === 'menu') return menuView();
   homeView();
 }
@@ -287,6 +323,7 @@ function deckView(d) {
     <header class="bar"><a class="icon" href="#" aria-label="Back">‹</a><h1>${esc(d.name)}</h1></header>
     <section class="summary">${summary(stats(d.cards))}
       <div class="row"><a class="btn primary" href="#study/${d.id}">Study</a><a class="btn" href="#browse/${d.id}/0">Browse</a></div>
+      ${TOPICS[d.id] ? `<a class="btn practice" href="#topics/${d.id}">✏️ Practice</a>` : ''}
     </section>
     <ul class="cards">${d.cards.map((c, i) => `<li><a href="#browse/${d.id}/${i}"><span class="dot ${state(c)}"></span><b>${heText(frontText(c))}</b>${c.f.POS ? `<i class="pos">${esc(plain(c.f.POS))}</i>` : ''}<span>${heText(backText(c))}</span></a></li>`).join('')}</ul>`;
 }
@@ -430,7 +467,8 @@ function menuView() {
     return;
   }
   const list = url => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
-  const [anim, audio] = await Promise.all([list('anim/index.json'), list('audio/index.json')]);
+  const [anim, audio, topics] = await Promise.all([list('anim/index.json'), list('audio/index.json'), list('practice/vocab.json')]);
+  TOPICS = topics;
   ANIM = new Set(anim);
   AUDIO = new Set(Array.isArray(audio) ? audio : Object.values(audio)); // {spoken text: file} or [file]
   addEventListener('hashchange', render);
