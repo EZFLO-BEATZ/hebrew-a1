@@ -70,6 +70,7 @@ function answer(card, good) {
   saveProgress();
 }
 const isDue = c => progress[c.id] && progress[c.id][1] <= today();
+const reviewed = d => d.cards.filter(c => c.kind === 'vocab' && progress[c.id]); // words answered at least once
 const state = c => !progress[c.id] ? 'new' : progress[c.id][0] ? 'learned' : 'learning';
 function stats(cards) {
   let learned = 0, due = 0;
@@ -283,6 +284,7 @@ function render() {
   if (view === 'deck' && S.decks.has(a)) return deckView(S.decks.get(a));
   if (view === 'browse' && S.decks.has(a)) return cardView({ mode: 'browse', deck: S.decks.get(a), i: +b || 0 });
   if (view === 'study' && (S.decks.has(a) || S.col.groups[+a?.match(/^g(\d+)$/)?.[1]])) return studyView(a);
+  if (view === 'review' && S.decks.has(a)) return reviewView(S.decks.get(a));
   if (view === 'practice' && S.decks.has(a) && practiceOf(S.decks.get(a).cards[+b]).length) {
     const c = S.decks.get(a).cards[+b];
     return practiceView({ questions: practiceOf(c), title: sanitize(c.f.Structure ?? ''), back: 'Back to the card' });
@@ -319,10 +321,12 @@ function deckRow(d) {
 }
 
 function deckView(d) {
+  const n = reviewed(d).length;
   $app.innerHTML = `
     <header class="bar"><a class="icon" href="#" aria-label="Back">‹</a><h1>${esc(d.name)}</h1></header>
     <section class="summary">${summary(stats(d.cards))}
       <div class="row"><a class="btn primary" href="#study/${d.id}">Study</a><a class="btn" href="#browse/${d.id}/0">Browse</a></div>
+      ${n ? `<a class="btn practice" href="#review/${d.id}">🔀 Random review · ${n} word${n === 1 ? '' : 's'}</a>` : ''}
       ${TOPICS[d.id] ? `<a class="btn practice" href="#topics/${d.id}">✏️ Practice</a>` : ''}
     </section>
     <ul class="cards">${d.cards.map((c, i) => `<li><a href="#browse/${d.id}/${i}"><span class="dot ${state(c)}"></span><b>${heText(frontText(c))}</b>${c.f.POS ? `<i class="pos">${esc(plain(c.f.POS))}</i>` : ''}<span>${heText(backText(c))}</span></a></li>`).join('')}</ul>`;
@@ -334,6 +338,11 @@ function studyView(scope) {
     const fresh = cards.filter(c => !progress[c.id]).slice(0, NEW_PER_SESSION);
     S.session = { scope, queue: [...cards.filter(isDue), ...fresh], done: 0, back: scope[0] === 'g' ? '#' : `#deck/${scope}` };
   }
+  cardView({ mode: 'study' });
+}
+
+function reviewView(d) { // every reviewed word of a unit, due or not, in a new random order each time
+  S.session = { scope: `review/${d.id}`, queue: shuffle(reviewed(d)), done: 0, back: `#deck/${d.id}`, extra: true };
   cardView({ mode: 'study' });
 }
 
@@ -369,7 +378,8 @@ function cardView(o) {
   $app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(+b.dataset.go));
   $app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
     const good = b.dataset.a === '1';
-    answer(card, good);
+    // In a random review, knowing a word before it is due must not push its next review further away.
+    if (!(S.session?.extra && !browse && good && !isDue(card))) answer(card, good);
     S.flipped = false;
     if (browse) return o.i < n - 1 ? go(1) : (location.hash = back);
     const s = S.session;
