@@ -1,0 +1,1664 @@
+[
+{
+"id": "people",
+"title": "People",
+"about": "I, my, to me, me",
+"sections": [
+{
+"title": "I, my, to me, me",
+"note": "The masculine plural also covers mixed groups. Use the <b>to me</b> column for <b>I have</b> (יֵשׁ לִי), <b>it hurts</b> (כּוֹאֵב לִי) and <b>I'm cold</b> (קַר לִי). Use the <b>me</b> column after most verbs: it is אֶת plus the person. A few verbs take <b>to me</b> instead: לַעֲזֹר לִי (to help me).",
+"cols": [
+"I",
+"my",
+"to me",
+"me"
+],
+"rows": [
+[
+{
+"he": "אֲנִי",
+"translit": "aní",
+"en": "I",
+"audio": "bd038c933b55106096006e38051d75d6ef765d9c.m4a"
+},
+{
+"he": "שֶׁלִּי",
+"translit": "shelí",
+"audio": "95dc5d7b57e6671e359b519cf943aac35a73e25f.m4a"
+},
+{
+"he": "לִי",
+"translit": "li",
+"audio": "2e489405bd8ccf4bd9a74a8bf92cf6165dc01daa.m4a"
+},
+{
+"he": "אוֹתִי",
+"translit": "otí",
+"audio": "6b994ce2e31ca179a81a18c80f4c8156d7e6def1.m4a"
+}
+],
+[
+{
+"he": "אַתָּה",
+"translit": "atá",
+"en": "you (m.)",
+"audio": "1d93aff0b51cb86fcef0f84c9d9676550b0e7e79.m4a"
+},
+{
+"he": "שֶׁלְּךָ",
+"translit": "shelchá",
+"audio": "2039067c9d0866a6c4e4a78b30f63a53a52e3f25.m4a"
+},
+{
+"he": "לְךָ",
+"translit": "lechá",
+"audio": "366cb91483531b4694af6f4457d5af60ccafcfc1.m4a"
+},
+{
+"he": "אוֹתְךָ",
+"translit": "otchá",
+"audio": "f61bf743459b6a35ed60a372c0b12c4098d80295.m4a"
+}
+],
+[
+{
+"he": "אַתְּ",
+"translit": "at",
+"en": "you (f.)",
+"audio": "2a68fecafbccdd83d857e1c951139a52e4aadf2d.m4a"
+},
+{
+"he": "שֶׁלָּךְ",
+"translit": "shelách",
+"audio": "037f7832dca1f2d6d71c4d69b17a90fe0e8cfae5.m4a"
+},
+{
+"he": "לָךְ",
+"translit": "lach",
+"audio": "b8f8f06e12ef1bfb02d4e371f3ee8fe0fcaa358e.m4a"
+},
+{
+"he": "אוֹתָךְ",
+"translit": "otách",
+"audio": "dddabc19949f13bbe8c885c541cdfd22cf5d9ef3.m4a"
+}
+],
+[
+{
+"he": "הוּא",
+"translit": "hu",
+"en": "he",
+"audio": "8dc3b933f4bf6acb000aff6356782acd9164b9f6.m4a"
+},
+{
+"he": "שֶׁלּוֹ",
+"translit": "sheló",
+"audio": "ea84884afe4ab0b93f2abe6fadc22f063a83f6f0.m4a"
+},
+{
+"he": "לוֹ",
+"translit": "lo",
+"audio": "008a9ac82e25887263a35351ecdec721cae67261.m4a"
+},
+{
+"he": "אוֹתוֹ",
+"translit": "otó",
+"audio": "463aa2d302caa25a01d438b908b678909bcce209.m4a"
+}
+],
+[
+{
+"he": "הִיא",
+"translit": "hi",
+"en": "she",
+"audio": "1fa389e163136475d3df0697030264b25fa739a8.m4a"
+},
+{
+"he": "שֶׁלָּהּ",
+"translit": "sheláh",
+"audio": "35f1cdd22be5553bafb2bed1b6522857f6bbd10e.m4a"
+},
+{
+"he": "לָהּ",
+"translit": "lah",
+"audio": "3fc0bdac01537866b6091e27d4f456ca199a2de9.m4a"
+},
+{
+"he": "אוֹתָהּ",
+"translit": "otáh",
+"audio": "ab3c8b3d8e5ad7dca4c7a8ff133914e93ce10984.m4a"
+}
+],
+[
+{
+"he": "אֲנַחְנוּ",
+"translit": "anáchnu",
+"en": "we",
+"audio": "68e6bd4e69fd5b7df4abcd1bdf823ce494bd9adb.m4a"
+},
+{
+"he": "שֶׁלָּנוּ",
+"translit": "shelánu",
+"audio": "3b75e3193a899d4bd2cdae38f8624a3360460834.m4a"
+},
+{
+"he": "לָנוּ",
+"translit": "lánu",
+"audio": "e300ffe1fd08b0b13efbadc34ebf469da6fe24c6.m4a"
+},
+{
+"he": "אוֹתָנוּ",
+"translit": "otánu",
+"audio": "1e60ba2a83557d74a0cc78b21bec1eb2be5793ea.m4a"
+}
+],
+[
+{
+"he": "אַתֶּם",
+"translit": "atém",
+"en": "you (m. pl.)",
+"audio": "747904906e8cb38ad82aad78a1521ca77451620e.m4a"
+},
+{
+"he": "שֶׁלָּכֶם",
+"translit": "shelachém",
+"audio": "a46ba5776ab411f81576fa1c1557fd1402c8dc90.m4a"
+},
+{
+"he": "לָכֶם",
+"translit": "lachém",
+"audio": "c4832ea865256b76314cd1f67ee0d113248ac113.m4a"
+},
+{
+"he": "אֶתְכֶם",
+"translit": "etchém",
+"audio": "e7bf96a48645d418b07ece9eb8839eb37f48d6f6.m4a"
+}
+],
+[
+{
+"he": "אַתֶּן",
+"translit": "atén",
+"en": "you (f. pl.)",
+"audio": "23941a0b190d6504723b2ed1c2b28bd760619204.m4a"
+},
+{
+"he": "שֶׁלָּכֶן",
+"translit": "shelachén",
+"audio": "ea731c75cb75476d918f0d392177b1da049fafea.m4a"
+},
+{
+"he": "לָכֶן",
+"translit": "lachén",
+"audio": "64a3cbbcba0298aac43191322ccc7e4951958784.m4a"
+},
+{
+"he": "אֶתְכֶן",
+"translit": "etchén",
+"audio": "40a84ee5c8168e61da25c01ea885725d051408c4.m4a"
+}
+],
+[
+{
+"he": "הֵם",
+"translit": "hem",
+"en": "they (m.)",
+"audio": "44c42b43ac9d6fb74f5fa3a7e004ffd326806694.m4a"
+},
+{
+"he": "שֶׁלָּהֶם",
+"translit": "shelahém",
+"audio": "52be10c71ce88841cc1c102c451f3317d6742344.m4a"
+},
+{
+"he": "לָהֶם",
+"translit": "lahém",
+"audio": "05c5c9427055c7e69de1e6277de8407de96dc323.m4a"
+},
+{
+"he": "אוֹתָם",
+"translit": "otám",
+"audio": "bdc0e2dbc03b2954d8d56aa3fe5f13401c71f812.m4a"
+}
+],
+[
+{
+"he": "הֵן",
+"translit": "hen",
+"en": "they (f.)",
+"audio": "730d887022c19bf423d1637717d79d672b662bb2.m4a"
+},
+{
+"he": "שֶׁלָּהֶן",
+"translit": "shelahén",
+"audio": "d1da73d10001fad0ee005ea2d223f969f8f0ca3d.m4a"
+},
+{
+"he": "לָהֶן",
+"translit": "lahén",
+"audio": "74a583394265d8a22f07b9d44cfb52719b6903f5.m4a"
+},
+{
+"he": "אוֹתָן",
+"translit": "otán",
+"audio": "052a89cad543c496212e53d03cf6717350812a24.m4a"
+}
+]
+],
+"examples": [
+{
+"he": "הַסֵּפֶר שֶׁלִּי",
+"translit": "haséfer shelí",
+"en": "my book",
+"audio": "9a50c9d4f83b4a5b9517b94f4afa55d2edb497e9.m4a"
+},
+{
+"he": "יֵשׁ לִי סֵפֶר",
+"translit": "yesh li séfer",
+"en": "I have a book",
+"audio": "97366e674bd5bcaeab6f1bbf66ebc2b3cb306b78.m4a"
+},
+{
+"he": "הוּא מַכִּיר אוֹתִי",
+"translit": "hu makír otí",
+"en": "he knows me",
+"audio": "32b60dad75992dc0bac78990e9fe9f25a6024013.m4a"
+}
+]
+}
+],
+"cards": [
+"KqFc?(f<fw",
+"z}OiB8`)D&",
+"dF;v+c9]p5",
+"tW_mTt?i!T",
+"Gf:sh37Fmi",
+"j&o4,Cq3a^",
+"LXTTk-PXK-"
+]
+},
+{
+"id": "verbs",
+"title": "Verb patterns",
+"about": "Present and past endings",
+"sections": [
+{
+"title": "Present: four forms",
+"note": "The form matches who does it: one male, one female, a group, or a group of women. Each row stands for a common pattern. Every verb card shows its own forms.",
+"cols": [
+"",
+"m.",
+"f.",
+"m. pl.",
+"f. pl."
+],
+"rows": [
+[
+"eat",
+{
+"he": "אוֹכֵל",
+"translit": "ochél",
+"audio": "6011168d512d34f474c8fe5e0ac44f4103fc8187.m4a"
+},
+{
+"he": "אוֹכֶלֶת",
+"translit": "ochélet",
+"audio": "d8ad87b1df50f9bcfd2fdba05093f6100f6c6550.m4a"
+},
+{
+"he": "אוֹכְלִים",
+"translit": "ochlím",
+"audio": "a738fa98d08d3bd2b29efbd4ed36704de1cd3136.m4a"
+},
+{
+"he": "אוֹכְלוֹת",
+"translit": "ochlót",
+"audio": "4db4407d0f2907b444b0abec23c9e3d5936e778e.m4a"
+}
+],
+[
+"open",
+{
+"he": "פּוֹתֵחַ",
+"translit": "potéach",
+"audio": "d83dbff7a4e8710cfc5fbaaee338a7494d7542fd.m4a"
+},
+{
+"he": "פּוֹתַחַת",
+"translit": "potáchat",
+"audio": "efd1ac4c1e14b4c70d2cb324b8f7913bd5795f23.m4a"
+},
+{
+"he": "פּוֹתְחִים",
+"translit": "potchím",
+"audio": "3b98013205af6e627f7610dfbccb665c17670313.m4a"
+},
+{
+"he": "פּוֹתְחוֹת",
+"translit": "potchót",
+"audio": "964e2a239f567207ab306769efdd41446fae7046.m4a"
+}
+],
+[
+"read",
+{
+"he": "קוֹרֵא",
+"translit": "koré",
+"audio": "bba0a5d8c8dfd6084572ee52c854b13f7807dfad.m4a"
+},
+{
+"he": "קוֹרֵאת",
+"translit": "korét",
+"audio": "375049b3acc4612fc911732b976824494cb859c0.m4a"
+},
+{
+"he": "קוֹרְאִים",
+"translit": "korím",
+"audio": "6494dc7ebcdd41ba2ec8863c7f078ba6a391c8ab.m4a"
+},
+{
+"he": "קוֹרְאוֹת",
+"translit": "korót",
+"audio": "d25799e97bbf44daba7281a6cd45a34289fddb55.m4a"
+}
+],
+[
+"live",
+{
+"he": "גָּר",
+"translit": "gar",
+"audio": "6bb874af05400aac6cbe678af40701e0132267a1.m4a"
+},
+{
+"he": "גָּרָה",
+"translit": "gará",
+"audio": "5716e5485d0d20b2ba5ae2dc8cc0663f381eb608.m4a"
+},
+{
+"he": "גָּרִים",
+"translit": "garím",
+"audio": "fb66626497701c8cf558331a48530a20e3f0135a.m4a"
+},
+{
+"he": "גָּרוֹת",
+"translit": "garót",
+"audio": "322ee071e12ac08e05079e0e636f7a693134c898.m4a"
+}
+],
+[
+"want",
+{
+"he": "רוֹצֶה",
+"translit": "rotzé",
+"audio": "ff577cce3ccf12f239eec7d9e890538e993fcda6.m4a"
+},
+{
+"he": "רוֹצָה",
+"translit": "rotzá",
+"audio": "e5771658a22b3ccf0e6be2c092cb717fe835587b.m4a"
+},
+{
+"he": "רוֹצִים",
+"translit": "rotzím",
+"audio": "8ecd9d5f76a0df476f1ab648035494ad526392c7.m4a"
+},
+{
+"he": "רוֹצוֹת",
+"translit": "rotzót",
+"audio": "fc6fd9f2b04f2e5234e57e48ca0bdeb3eab3b565.m4a"
+}
+],
+[
+"speak",
+{
+"he": "מְדַבֵּר",
+"translit": "medabér",
+"audio": "662fcfbd8feeb2fdfb1263b6b192b9fcc8360737.m4a"
+},
+{
+"he": "מְדַבֶּרֶת",
+"translit": "medabéret",
+"audio": "752c1d623fcaf6877799dd9f600664184d49f315.m4a"
+},
+{
+"he": "מְדַבְּרִים",
+"translit": "medabrím",
+"audio": "55d414ceddca454df0d8fbfae14c433fbce4d608.m4a"
+},
+{
+"he": "מְדַבְּרוֹת",
+"translit": "medabrót",
+"audio": "a66c1f84341ffa2de6f3dc8e43929363cf7de000.m4a"
+}
+],
+[
+"clean",
+{
+"he": "מְנַקֶּה",
+"translit": "menaké",
+"audio": "0ab639ef7be6d323a0181706a3cd86d10d2271f2.m4a"
+},
+{
+"he": "מְנַקָּה",
+"translit": "menaká",
+"audio": "0c2fd0074cdcb2d7b4f54ff78822f2eb1d7ab46a.m4a"
+},
+{
+"he": "מְנַקִּים",
+"translit": "menakím",
+"audio": "f79e574ac5dcdf4379f1c18ec91ff4c27b5b8393.m4a"
+},
+{
+"he": "מְנַקּוֹת",
+"translit": "menakót",
+"audio": "496b69b3cba1b34f2750c3ae9a2310ee78607fc9.m4a"
+}
+],
+[
+"understand",
+{
+"he": "מֵבִין",
+"translit": "mevín",
+"audio": "aacc9dba6e47f935d50aa9d6fc40c977d7fcb5c4.m4a"
+},
+{
+"he": "מְבִינָה",
+"translit": "meviná",
+"audio": "b2535684cc761f6841a418813fd9320648cb47e7.m4a"
+},
+{
+"he": "מְבִינִים",
+"translit": "meviním",
+"audio": "478c954ea6bc8de17409f9582065d385dc4324b3.m4a"
+},
+{
+"he": "מְבִינוֹת",
+"translit": "mevinót",
+"audio": "373d726c9fd2f443fb7993ff8fbcd98752b93bb6.m4a"
+}
+],
+[
+"get dressed",
+{
+"he": "מִתְלַבֵּשׁ",
+"translit": "mitlabésh",
+"audio": "daa1cd27cc134ad35a947ab3cf3c3fec7d6edafd.m4a"
+},
+{
+"he": "מִתְלַבֶּשֶׁת",
+"translit": "mitlabéshet",
+"audio": "cc9cd12c57a7da794119e19ca1751066183e3ad1.m4a"
+},
+{
+"he": "מִתְלַבְּשִׁים",
+"translit": "mitlabshím",
+"audio": "c3d86a1026f22306dc5a5f611ae7f128ba332f45.m4a"
+},
+{
+"he": "מִתְלַבְּשׁוֹת",
+"translit": "mitlabshót",
+"audio": "70b4daa02072c9010d098b60871c763ee388b2a2.m4a"
+}
+],
+[
+"enter",
+{
+"he": "נִכְנָס",
+"translit": "nichnás",
+"audio": "14127466a6ae001171a586b40e90013d7d3adbdd.m4a"
+},
+{
+"he": "נִכְנֶסֶת",
+"translit": "nichnéset",
+"audio": "02ba89e9db8f15ac4681b224efd4debaa041cf64.m4a"
+},
+{
+"he": "נִכְנָסִים",
+"translit": "nichnasím",
+"audio": "45f77e3b8dc6c8e547dcb0dcbd994b5a9b54cc08.m4a"
+},
+{
+"he": "נִכְנָסוֹת",
+"translit": "nichnasót",
+"audio": "3ce6431bed5ee7b9b03515cca91aa8f14414ae12.m4a"
+}
+]
+]
+},
+{
+"title": "Past: one ending per person",
+"note": "The endings are the same for almost every verb. Verbs that end in ־ָה in the <b>he</b> form, like שָׁתָה (drank), follow הָיָה: <b>she</b> ends in ־תָה (שָׁתְתָה), and <b>they</b> loses the ה (שָׁתוּ).",
+"cols": [
+"",
+"ending",
+"was, were",
+"wrote"
+],
+"rows": [
+[
+"I",
+"־תִּי",
+{
+"he": "הָיִיתִי",
+"translit": "hayíti",
+"audio": "fa60465a766374c659f8f0703d3be5e17ba3ca51.m4a"
+},
+{
+"he": "כָּתַבְתִּי",
+"translit": "katávti",
+"audio": "335cb75391ab36259d1530aa1b840e79213157c3.m4a"
+}
+],
+[
+"you (m.)",
+"־תָּ",
+{
+"he": "הָיִיתָ",
+"translit": "hayíta",
+"audio": "ae158736676af3f843be0f850a7640d0d1996e42.m4a"
+},
+{
+"he": "כָּתַבְתָּ",
+"translit": "katávta",
+"audio": "21ebb5d383a52d64b426f4a22629367b00d9e559.m4a"
+}
+],
+[
+"you (f.)",
+"־תְּ",
+{
+"he": "הָיִית",
+"translit": "hayít",
+"audio": "53523a76bf0bd9deb2efcdd07c828d049d25b1ca.m4a"
+},
+{
+"he": "כָּתַבְתְּ",
+"translit": "katávt",
+"audio": "6341b6d1dcf9e57fc20b48579d5c88f6b7a1d987.m4a"
+}
+],
+[
+"he",
+"–",
+{
+"he": "הָיָה",
+"translit": "hayá",
+"audio": "1014dec58de761935d7937d8e769c47345e21512.m4a"
+},
+{
+"he": "כָּתַב",
+"translit": "katáv",
+"audio": "9c3c45c35a2541a9ebc9fd83e6cd017eb27a330f.m4a"
+}
+],
+[
+"she",
+"־ָה",
+{
+"he": "הָיְתָה",
+"translit": "haytá",
+"audio": "0480839daa5a192a2651cfd90000c94407238037.m4a"
+},
+{
+"he": "כָּתְבָה",
+"translit": "katvá",
+"audio": "fc6024e4d0d9f07b0d72b8c794eb88a85c5e7881.m4a"
+}
+],
+[
+"we",
+"־נוּ",
+{
+"he": "הָיִינוּ",
+"translit": "hayínu",
+"audio": "f8ba26652d83e3adc24dad7022507c010b76b740.m4a"
+},
+{
+"he": "כָּתַבְנוּ",
+"translit": "katávnu",
+"audio": "321465f112e218e9b96ab786ce257172477f904e.m4a"
+}
+],
+[
+"you (m. pl.)",
+"־תֶּם",
+{
+"he": "הֱיִיתֶם",
+"translit": "heyitém",
+"audio": "686f3d01cb65fe0cce1242e5e6f493576cde6f72.m4a"
+},
+{
+"he": "כְּתַבְתֶּם",
+"translit": "ktavtém",
+"audio": "e669f3444190bc9cbbbd8e6b3d4f9fbf74d31223.m4a"
+}
+],
+[
+"you (f. pl.)",
+"־תֶּן",
+{
+"he": "הֱיִיתֶן",
+"translit": "heyitén",
+"audio": "12491596064d865382a7f21ee27df6c3b63942cc.m4a"
+},
+{
+"he": "כְּתַבְתֶּן",
+"translit": "ktavtén",
+"audio": "c8e23a672fa82a8598c1657186620c27f70dd68b.m4a"
+}
+],
+[
+"they",
+"־וּ",
+{
+"he": "הָיוּ",
+"translit": "hayú",
+"audio": "34e79c5a98d08632748c91f185b9f4345e0deb83.m4a"
+},
+{
+"he": "כָּתְבוּ",
+"translit": "katvú",
+"audio": "c83dcd49f65274e985fa97a26979dbcd9bf7c453.m4a"
+}
+]
+]
+}
+],
+"cards": [
+"iVYn%!~:Fz",
+"O&UnB1NB/o",
+"JcM4lhI._l",
+"NYM7?rhGC>"
+]
+},
+{
+"id": "gender",
+"title": "Masculine and feminine",
+"about": "Nouns, plurals, adjectives, this and these",
+"sections": [
+{
+"title": "Nouns: the usual endings",
+"note": "The vowels inside the word often change in the plural, so learn both forms together.",
+"cols": [
+"",
+"one",
+"more than one"
+],
+"rows": [
+[
+"m.: add ־ִים",
+{
+"he": "סֵפֶר",
+"translit": "séfer",
+"en": "book",
+"audio": "952c2b11046f0d1b82e6004f8cacbe2f50f97e3f.m4a"
+},
+{
+"he": "סְפָרִים",
+"translit": "sfarím",
+"audio": "16cff8434ad6fc9247e6f63a8dc4bd5ae64a253e.m4a"
+}
+],
+[
+"f. in ־ָה: change to ־וֹת",
+{
+"he": "שְׁאֵלָה",
+"translit": "sheelá",
+"en": "question",
+"audio": "88f828decd28d6333c661e8e96260965eb94082d.m4a"
+},
+{
+"he": "שְׁאֵלוֹת",
+"translit": "sheelót",
+"audio": "853ec06e116a86e9ab82dd12c75c020d3e524ebe.m4a"
+}
+],
+[
+"f. in ־ת: change to ־וֹת",
+{
+"he": "מַחְבֶּרֶת",
+"translit": "machbéret",
+"en": "notebook",
+"audio": "598ac1129c2ef17a1b3e71f9faa91f92cd20dff5.m4a"
+},
+{
+"he": "מַחְבָּרוֹת",
+"translit": "machbarót",
+"audio": "d580d64e59ac49dc64b432384bb3154054ecbb2d.m4a"
+}
+]
+]
+},
+{
+"title": "Nouns that break the pattern",
+"note": "The gender never changes with the plural ending: שֻׁלְחָנוֹת is still masculine.",
+"cols": [
+"",
+"one",
+"more than one"
+],
+"rows": [
+[
+"m., plural in ־וֹת",
+{
+"he": "שֻׁלְחָן",
+"translit": "shulchán",
+"en": "table",
+"audio": "80335ecca2eeb5d694e12d9402612d634a6ad788.m4a"
+},
+{
+"he": "שֻׁלְחָנוֹת",
+"translit": "shulchanót",
+"audio": "71282c10f6af5dca3b5cfe229e9da3eaaf898e74.m4a"
+}
+],
+[
+"",
+{
+"he": "שֵׁם",
+"translit": "shem",
+"en": "name",
+"audio": "67de4784c0ae4989aa3c238dfbb5975b9c432bf8.m4a"
+},
+{
+"he": "שֵׁמוֹת",
+"translit": "shemót",
+"audio": "d2fe5371a2665081485e126bae31e62f36d27451.m4a"
+}
+],
+[
+"",
+{
+"he": "רְחוֹב",
+"translit": "rechóv",
+"en": "street",
+"audio": "6095f03fbc912e3b69e3fa0ae7a672f0df250db0.m4a"
+},
+{
+"he": "רְחוֹבוֹת",
+"translit": "rechovót",
+"audio": "f82b28c14a4e2350cb85994ca519dc528267648e.m4a"
+}
+],
+[
+"m., but ends in ־ָה",
+{
+"he": "לַיְלָה",
+"translit": "láyla",
+"en": "night",
+"audio": "106af6b245a70d5d7ab818e3380ddce8e4a06b53.m4a"
+},
+{
+"he": "לֵילוֹת",
+"translit": "leilót",
+"audio": "d0af5c13d82a7509b4f3bd6c3209ba042379513d.m4a"
+}
+],
+[
+"f., plural in ־ִים",
+{
+"he": "מִלָּה",
+"translit": "milá",
+"en": "word",
+"audio": "6c5b8dca83025339272f322734001120cbd155a5.m4a"
+},
+{
+"he": "מִלִּים",
+"translit": "milím",
+"audio": "35e90b966cc0830461239ec8994a673a3e7d2593.m4a"
+}
+],
+[
+"",
+{
+"he": "שָׁנָה",
+"translit": "shaná",
+"en": "year",
+"audio": "2155b364fb04258489fa25b208fe99b0138f43f9.m4a"
+},
+{
+"he": "שָׁנִים",
+"translit": "shaním",
+"audio": "4b38a862356983693813cd6cfa73541881432d5e.m4a"
+}
+],
+[
+"",
+{
+"he": "בֵּיצָה",
+"translit": "betzá",
+"en": "egg",
+"audio": "66f86a5efb38e8896f908b8004b8b1fca5d2cfd9.m4a"
+},
+{
+"he": "בֵּיצִים",
+"translit": "betzím",
+"audio": "c84489302c7bddb1ed6d0bf5134861c3ef380d05.m4a"
+}
+],
+[
+"f., with no f. ending",
+{
+"he": "עִיר",
+"translit": "ir",
+"en": "city",
+"audio": "e946f7835c6481a1f646d222d30af705e28813d7.m4a"
+},
+{
+"he": "עָרִים",
+"translit": "arím",
+"audio": "fb8899fad2cb9dc6a58beeb0a6f9ff10e468f471.m4a"
+}
+],
+[
+"f., comes in pairs",
+{
+"he": "יָד",
+"translit": "yad",
+"en": "hand",
+"audio": "3d41ee7cecc7090030a0c325865a560380c878a8.m4a"
+},
+{
+"he": "יָדַיִם",
+"translit": "yadáyim",
+"audio": "50a1099fbbbeb4a8371a87ff9a6de098e23b3988.m4a"
+}
+],
+[
+"irregular, m.",
+{
+"he": "אִישׁ",
+"translit": "ish",
+"en": "man (plural: people)",
+"audio": "72db750e8434bf6a95156734333dee742d3ece14.m4a"
+},
+{
+"he": "אֲנָשִׁים",
+"translit": "anashím",
+"audio": "4368f004273d6e58ae7def2f242b5b9ddb8bbec0.m4a"
+}
+],
+[
+"irregular, f.",
+{
+"he": "אִשָּׁה",
+"translit": "ishá",
+"en": "woman",
+"audio": "2c6e2e95b2d95dc5473923d9e6070e3a1d7e3278.m4a"
+},
+{
+"he": "נָשִׁים",
+"translit": "nashím",
+"audio": "f2b71a053e48eeb898773003f0ce134ffcd1a099.m4a"
+}
+],
+[
+"irregular, m.",
+{
+"he": "בַּיִת",
+"translit": "báyit",
+"en": "house",
+"audio": "d1a4aacf0d0bac40eff86a4822b24bde2cdf0820.m4a"
+},
+{
+"he": "בָּתִּים",
+"translit": "batím",
+"audio": "b965cc788521d4a7c222c5aeb6319a9e30d1b8b6.m4a"
+}
+]
+]
+},
+{
+"title": "Adjectives: four forms",
+"note": "The adjective comes after the noun and matches its gender and number.",
+"cols": [
+"",
+"m.",
+"f.",
+"m. pl.",
+"f. pl."
+],
+"rows": [
+[
+"big",
+{
+"he": "גָּדוֹל",
+"translit": "gadól",
+"audio": "7c112481ffbe748c588318ca9741db0aff7d12d7.m4a"
+},
+{
+"he": "גְּדוֹלָה",
+"translit": "gdolá",
+"audio": "6a9322d16192db6179965c7eb69d4e701988a09a.m4a"
+},
+{
+"he": "גְּדוֹלִים",
+"translit": "gdolím",
+"audio": "1b87d918c7dda2791d31337cbddd95e353bb9a1c.m4a"
+},
+{
+"he": "גְּדוֹלוֹת",
+"translit": "gdolót",
+"audio": "e5370ef107346536f30a1e056cd7ccc0ad62dad7.m4a"
+}
+],
+[
+"tasty",
+{
+"he": "טָעִים",
+"translit": "taím",
+"audio": "75f49d7363e32989274ceb8de20cc7bd538f59d4.m4a"
+},
+{
+"he": "טְעִימָה",
+"translit": "teimá",
+"audio": "f299fcb111e29c8884aa60b8efe17e6579f0774f.m4a"
+},
+{
+"he": "טְעִימִים",
+"translit": "teimím",
+"audio": "f8d1493d720f1f92e4d189c16f79574d3a5231b2.m4a"
+},
+{
+"he": "טְעִימוֹת",
+"translit": "teimót",
+"audio": "8d45a4f39eb451fc5d96eff63d4b250104c5c7f1.m4a"
+}
+],
+[
+"new",
+{
+"he": "חָדָשׁ",
+"translit": "chadásh",
+"audio": "81a94e50d150ab02fb631db30b56ae9f994d0e18.m4a"
+},
+{
+"he": "חֲדָשָׁה",
+"translit": "chadashá",
+"audio": "15ad474a7320c313a9e8e322bc9f0c3c439d8bf4.m4a"
+},
+{
+"he": "חֲדָשִׁים",
+"translit": "chadashím",
+"audio": "79c729525744377e53dea6eabc29264095dad225.m4a"
+},
+{
+"he": "חֲדָשׁוֹת",
+"translit": "chadashót",
+"audio": "efbc825058f660a688b4dba12e21cd150f8cf793.m4a"
+}
+],
+[
+"pretty",
+{
+"he": "יָפֶה",
+"translit": "yafé",
+"audio": "267ac633fe2660d155ada7f46d00c619b9e6e54e.m4a"
+},
+{
+"he": "יָפָה",
+"translit": "yafá",
+"audio": "645e52814f581f56a4a51e09cd588171d277b73e.m4a"
+},
+{
+"he": "יָפִים",
+"translit": "yafím",
+"audio": "13156123a779f699345e613aa3118ab9fcff77c8.m4a"
+},
+{
+"he": "יָפוֹת",
+"translit": "yafót",
+"audio": "1eee63bdaed31144b735be7a7961ce6bf482e152.m4a"
+}
+]
+]
+},
+{
+"title": "This and these",
+"cols": [
+"",
+"m.",
+"f.",
+"plural"
+],
+"rows": [
+[
+"this is …, these are …",
+{
+"he": "זֶה",
+"translit": "ze",
+"audio": "9eacda69350999e16f6c78857177d3703c424d4d.m4a"
+},
+{
+"he": "זֹאת",
+"translit": "zot",
+"audio": "e7a39f482ea87862fa9f6307b07faad58e41378c.m4a"
+},
+{
+"he": "אֵלֶּה",
+"translit": "éle",
+"audio": "809bba25d5ac3355bedf5f712f75eaa42446ae02.m4a"
+}
+],
+[
+"this …, these …, after the noun",
+{
+"he": "הַזֶּה",
+"translit": "hazé",
+"audio": "e858d7320534b7fe79fcd8348fb18d0d970a5b37.m4a"
+},
+{
+"he": "הַזֹּאת",
+"translit": "hazót",
+"audio": "45bb3b23919efa1ff670b12017445191367089bf.m4a"
+},
+{
+"he": "הָאֵלֶּה",
+"translit": "haéle",
+"audio": "d7deb45bb413f7d1f34a1392a6e1377b44d57ad3.m4a"
+}
+]
+]
+}
+],
+"cards": [
+"G*rU`[6<yj",
+"D:R1D{e}Va",
+"x}cj3W?E-4",
+"Fvp1~$x;w."
+]
+},
+{
+"id": "numbers",
+"title": "Numbers",
+"about": "0–19 in both genders, tens, 100 and 1,000",
+"sections": [
+{
+"title": "0 to 19",
+"note": "Use the feminine for counting, phone numbers and the time. With a noun, match the noun's gender. From 3 to 10 the endings look reversed: the form in ־ָה is masculine.",
+"cols": [
+"",
+"f., counting",
+"m."
+],
+"rows": [
+[
+"0",
+{
+"he": "אֶפֶס",
+"translit": "éfes",
+"audio": "69ea1c58bd6800cb37512055e95569999c81fe00.m4a"
+},
+"–"
+],
+[
+"1",
+{
+"he": "אַחַת",
+"translit": "achát",
+"audio": "29219920b185a217abe24aebcf033172b7603fcb.m4a"
+},
+{
+"he": "אֶחָד",
+"translit": "echád",
+"audio": "1d5e08094165081d7d1585ab2c28e4113f887b34.m4a"
+}
+],
+[
+"2",
+{
+"he": "שְׁתַּיִם",
+"translit": "shtáyim",
+"audio": "819170cb113a950ea1aac0822af94688ad677ff5.m4a"
+},
+{
+"he": "שְׁנַיִם",
+"translit": "shnáyim",
+"audio": "a061276bf4f985d86c5bdd53c15ec7dbd33ecdb5.m4a"
+}
+],
+[
+"3",
+{
+"he": "שָׁלוֹשׁ",
+"translit": "shalósh",
+"audio": "235a3d2c8613dc3760c23e82de89f3346df61d55.m4a"
+},
+{
+"he": "שְׁלוֹשָׁה",
+"translit": "shloshá",
+"audio": "31596476e531d2b2786374094f9c591b4de6f112.m4a"
+}
+],
+[
+"4",
+{
+"he": "אַרְבַּע",
+"translit": "árba",
+"audio": "fc3957d689c9ce138e876b0fd9c20f3b9921f404.m4a"
+},
+{
+"he": "אַרְבָּעָה",
+"translit": "arbaá",
+"audio": "813a90250a5e2050ede156da471eb3f2de352b76.m4a"
+}
+],
+[
+"5",
+{
+"he": "חָמֵשׁ",
+"translit": "chamésh",
+"audio": "63fe316f8b58b6a4581bb532200a4290e7e458e1.m4a"
+},
+{
+"he": "חֲמִשָּׁה",
+"translit": "chamishá",
+"audio": "8a3e14ccd5f2a0d879e2d9e60bac7ac07930a05d.m4a"
+}
+],
+[
+"6",
+{
+"he": "שֵׁשׁ",
+"translit": "shesh",
+"audio": "36d60d09fd3e151a28dbff9739477c55cdf173ea.m4a"
+},
+{
+"he": "שִׁשָּׁה",
+"translit": "shishá",
+"audio": "02b9d9a26c2dea8f562b233468fdb690aead0b8f.m4a"
+}
+],
+[
+"7",
+{
+"he": "שֶׁבַע",
+"translit": "shéva",
+"audio": "fed45c4168e443ea2b2dc5f92fe588a407b20458.m4a"
+},
+{
+"he": "שִׁבְעָה",
+"translit": "shivá",
+"audio": "354f39a6454273b80ce592ea0b31e657e60f0c55.m4a"
+}
+],
+[
+"8",
+{
+"he": "שְׁמוֹנֶה",
+"translit": "shmóne",
+"audio": "d239d41bd603da3c6d78dfe9ae6b6cdde4ec1358.m4a"
+},
+{
+"he": "שְׁמוֹנָה",
+"translit": "shmoná",
+"audio": "cb785d9e2643974bc23f2304d352521ec68caae4.m4a"
+}
+],
+[
+"9",
+{
+"he": "תֵּשַׁע",
+"translit": "tésha",
+"audio": "7fc2af3c766567483301bf9858d37a6fcf840005.m4a"
+},
+{
+"he": "תִּשְׁעָה",
+"translit": "tishá",
+"audio": "d6e490492ea088637978e55fccbcd2f4e27ef5b8.m4a"
+}
+],
+[
+"10",
+{
+"he": "עֶשֶׂר",
+"translit": "éser",
+"audio": "293f833e1e8b61264a3e5d72c272742e7fb2f279.m4a"
+},
+{
+"he": "עֲשָׂרָה",
+"translit": "asará",
+"audio": "da98aec7c9783beb86f6d2303ce182edac5bf64b.m4a"
+}
+],
+[
+"11",
+{
+"he": "אַחַת עֶשְׂרֵה",
+"translit": "achát esré",
+"audio": "620aa1dda55e485be60363fb322725635cce92cb.m4a"
+},
+{
+"he": "אַחַד עָשָׂר",
+"translit": "achád asár",
+"audio": "a51938a36e7757c71a239e682fc3df677ec4ad7e.m4a"
+}
+],
+[
+"12",
+{
+"he": "שְׁתֵּים עֶשְׂרֵה",
+"translit": "shtem esré",
+"audio": "985abbbb5074b8df1d3864c32883b6623195792e.m4a"
+},
+{
+"he": "שְׁנֵים עָשָׂר",
+"translit": "shnem asár",
+"audio": "00870b9020c69fbb83c8804d034ced24b52cd821.m4a"
+}
+],
+[
+"13",
+{
+"he": "שְׁלוֹשׁ עֶשְׂרֵה",
+"translit": "shlosh esré",
+"audio": "ad7a43cb10a2be94be56dcd614b794da2ae3d6a6.m4a"
+},
+{
+"he": "שְׁלוֹשָׁה עָשָׂר",
+"translit": "shloshá asár",
+"audio": "3b890c4c2f3c153cb7d7f61ee5e5442425cba1d8.m4a"
+}
+],
+[
+"14",
+{
+"he": "אַרְבַּע עֶשְׂרֵה",
+"translit": "árba esré",
+"audio": "7048448ba6624c3f768efc55be6a6dfdd0de6db3.m4a"
+},
+{
+"he": "אַרְבָּעָה עָשָׂר",
+"translit": "arbaá asár",
+"audio": "f49f4aa47552c62f69fa9124f6ee330dac25e5ce.m4a"
+}
+],
+[
+"15",
+{
+"he": "חֲמֵשׁ עֶשְׂרֵה",
+"translit": "chamésh esré",
+"audio": "af9ce1c72180fb3019dad67e3d215e1676dc7171.m4a"
+},
+{
+"he": "חֲמִשָּׁה עָשָׂר",
+"translit": "chamishá asár",
+"audio": "3c03db0402f454a78f77f569dbf21434ad4b57eb.m4a"
+}
+],
+[
+"16",
+{
+"he": "שֵׁשׁ עֶשְׂרֵה",
+"translit": "shesh esré",
+"audio": "031c77466f077c35c38a3cdc8c575939b631f74d.m4a"
+},
+{
+"he": "שִׁשָּׁה עָשָׂר",
+"translit": "shishá asár",
+"audio": "2fc3727b7df390c1d3c65b000d0a02cdabd7f730.m4a"
+}
+],
+[
+"17",
+{
+"he": "שְׁבַע עֶשְׂרֵה",
+"translit": "shva esré",
+"audio": "4c775cda26b7033e95fca9f776534d4c0acf3e65.m4a"
+},
+{
+"he": "שִׁבְעָה עָשָׂר",
+"translit": "shivá asár",
+"audio": "7656d74a24181133a2d774e42943f5c6751cb7c1.m4a"
+}
+],
+[
+"18",
+{
+"he": "שְׁמוֹנֶה עֶשְׂרֵה",
+"translit": "shmóne esré",
+"audio": "2b5ac17ea46dc984857108032484b1a6b49293d3.m4a"
+},
+{
+"he": "שְׁמוֹנָה עָשָׂר",
+"translit": "shmoná asár",
+"audio": "0bc67356938cd36c032e92a397bb95da600248e0.m4a"
+}
+],
+[
+"19",
+{
+"he": "תְּשַׁע עֶשְׂרֵה",
+"translit": "tsha esré",
+"audio": "103fad85064fea12bf31ef73d61fc2b8273bcb5b.m4a"
+},
+{
+"he": "תִּשְׁעָה עָשָׂר",
+"translit": "tishá asár",
+"audio": "6b77886c654300cd765f63f72654e4c63e5e79cc.m4a"
+}
+]
+]
+},
+{
+"title": "Two of something",
+"note": "Right before a noun, <b>two</b> gets shorter.",
+"cols": [
+"",
+"f.",
+"m."
+],
+"rows": [
+[
+"two …",
+{
+"he": "שְׁתֵּי",
+"translit": "shtei",
+"audio": "d873d7345c9b96e01350ff5b88fe9d57d0aa4e05.m4a"
+},
+{
+"he": "שְׁנֵי",
+"translit": "shnei",
+"audio": "d16bec08f69580522ad00b74fbc453e5e8ea7a56.m4a"
+}
+]
+],
+"examples": [
+{
+"he": "שְׁתֵּי שְׁאֵלוֹת",
+"translit": "shtei sheelót",
+"en": "two questions",
+"audio": "f2638b44f004f328d19a24b14408a08ccc1709ce.m4a"
+},
+{
+"he": "שְׁנֵי סְפָרִים",
+"translit": "shnei sfarím",
+"en": "two books",
+"audio": "cb118498f2f068939f9aab1b2ccd82e7542f9194.m4a"
+}
+]
+},
+{
+"title": "Tens, 100 and 1,000",
+"note": "These have one form for both genders. For 21 to 99, add וְ־ (and) and a number from 1 to 9 in its f. or m. form.",
+"cols": [
+"",
+""
+],
+"rows": [
+[
+"20",
+{
+"he": "עֶשְׂרִים",
+"translit": "esrím",
+"audio": "49e430a790280cc4519bf31059ac9a9bf7349b6b.m4a"
+}
+],
+[
+"30",
+{
+"he": "שְׁלוֹשִׁים",
+"translit": "shloshím",
+"audio": "7ae59f73a47c4c0dd0312edd507cd1ff8bb0957a.m4a"
+}
+],
+[
+"40",
+{
+"he": "אַרְבָּעִים",
+"translit": "arbaím",
+"audio": "2052c4b1270c6dfabf7684b7f86374a8d2e99bec.m4a"
+}
+],
+[
+"50",
+{
+"he": "חֲמִשִּׁים",
+"translit": "chamishím",
+"audio": "ee551b1100e8c7effc9c6134f389ba7483d31afc.m4a"
+}
+],
+[
+"60",
+{
+"he": "שִׁשִּׁים",
+"translit": "shishím",
+"audio": "efd032682896f706f2aaae71b459a3b893cb09dd.m4a"
+}
+],
+[
+"70",
+{
+"he": "שִׁבְעִים",
+"translit": "shivím",
+"audio": "c5fbd9a737c63341d83cdc8b4943ca36091b4a57.m4a"
+}
+],
+[
+"80",
+{
+"he": "שְׁמוֹנִים",
+"translit": "shmoním",
+"audio": "c9caad8201df9e999b2be5dc3fddc5601866f85c.m4a"
+}
+],
+[
+"90",
+{
+"he": "תִּשְׁעִים",
+"translit": "tishím",
+"audio": "83d1a3365c61e547259847c2d79c27b7d0ed0563.m4a"
+}
+],
+[
+"100",
+{
+"he": "מֵאָה",
+"translit": "méa",
+"audio": "2976fb4fd39221e4a28f9c77e20bf14b8b4663e2.m4a"
+}
+],
+[
+"200",
+{
+"he": "מָאתַיִם",
+"translit": "matáyim",
+"audio": "bc7db1c5fb3ab3331b5a42e79a0ae31274bcca52.m4a"
+}
+],
+[
+"1,000",
+{
+"he": "אֶלֶף",
+"translit": "élef",
+"audio": "db0e63e012a6f68a07d48af3e1ce5f854100ddb1.m4a"
+}
+],
+[
+"2,000",
+{
+"he": "אַלְפַּיִם",
+"translit": "alpáyim",
+"audio": "6890132432596d08a44173a774b36cd30800f471.m4a"
+}
+]
+],
+"examples": [
+{
+"he": "עֶשְׂרִים וְאַרְבַּע",
+"translit": "esrím veárba",
+"en": "24 (f., counting)",
+"audio": "3419d157bfc02e958f686092e8ec57079ee172e8.m4a"
+},
+{
+"he": "עֶשְׂרִים וְאַרְבָּעָה",
+"translit": "esrím vearbaá",
+"en": "24 (m.)",
+"audio": "2146b2be8b355062c5406f4c849f4c62ec8cfc4f.m4a"
+}
+]
+}
+],
+"cards": [
+"KS:.@9XewO",
+"K;4/aa]n.l",
+"I|Ml3,]bqU"
+]
+},
+{
+"id": "joined",
+"title": "Small joined words",
+"about": "the, and, in, to, from",
+"sections": [
+{
+"title": "Joined to a word",
+"note": "These are written as part of the next word. <b>In</b> and <b>to</b> merge with <b>the</b>: the ה disappears and only its vowel stays.",
+"cols": [
+"",
+"a room",
+"the room"
+],
+"rows": [
+[
+"the: הַ־",
+"–",
+{
+"he": "הַחֶדֶר",
+"translit": "hachéder",
+"audio": "3c6f4e69e373ac19a94f628b1b133486d0bb1503.m4a"
+}
+],
+[
+"in: בְּ־",
+{
+"he": "בְּחֶדֶר",
+"translit": "bechéder",
+"audio": "dbe9812eed710e4eb957e9ad567ad73d753eae15.m4a"
+},
+{
+"he": "בַּחֶדֶר",
+"translit": "bachéder",
+"audio": "622a798c7248dbb3e6a9eb65ca9610575d165413.m4a"
+}
+],
+[
+"to: לְ־",
+{
+"he": "לְחֶדֶר",
+"translit": "lechéder",
+"audio": "d183e55dd1cd7fd47b61dd41e7918e6e433566c3.m4a"
+},
+{
+"he": "לַחֶדֶר",
+"translit": "lachéder",
+"audio": "e851648028f0ce6bc2ea5cabdf608a87deb78648.m4a"
+}
+],
+[
+"from: מִ־, מֵ־",
+{
+"he": "מֵחֶדֶר",
+"translit": "mechéder",
+"audio": "15b4bc1b78b45cd6836990a1d40417c0bb82faa9.m4a"
+},
+{
+"he": "מֵהַחֶדֶר",
+"translit": "mehachéder",
+"audio": "645af210e4825a4369b61a264114879a005cb0e1.m4a"
+}
+],
+[
+"and: וְ־",
+{
+"he": "וְחֶדֶר",
+"translit": "vechéder",
+"audio": "4c2bcae7c30d684189646ecd2476e2efc3302743.m4a"
+},
+{
+"he": "וְהַחֶדֶר",
+"translit": "vehachéder",
+"audio": "fa683438baafad2a35daafa5eb2273295177cafd.m4a"
+}
+]
+]
+},
+{
+"title": "When the vowel changes",
+"note": "You will understand these without the rule. <b>The</b> sounds different only with הֶ־ (<b>he-</b>). <b>And</b> can be <b>u-</b> or, in the time, <b>va-</b>. <b>From</b> is <b>mi-</b> or <b>me-</b>.",
+"cols": [
+"",
+"example"
+],
+"rows": [
+[
+"הָ־ usually before א, ע, ר",
+{
+"he": "הָעִיר",
+"translit": "haír",
+"en": "the city",
+"audio": "31532deea8de629cff3cae35524e68ce12752893.m4a"
+}
+],
+[
+"הֶ־ in some words",
+{
+"he": "הֶחָבֵר",
+"translit": "hechavér",
+"en": "the friend",
+"audio": "fac909ad12b97c5055400bce472c68157eab2026.m4a"
+}
+],
+[
+"בָּ־, לָ־: in the, to the, usually before א, ע, ר",
+{
+"he": "בָּעִיר",
+"translit": "baír",
+"en": "in the city",
+"audio": "7679d93f4c504fa8ea72de4b23246184fca9cb4f.m4a"
+}
+],
+[
+"וּ־ before ב, מ, פ and some other words",
+{
+"he": "וּמַיִם",
+"translit": "umáyim",
+"en": "and water",
+"audio": "7f089f785025a008680384bab7571ceecd0d4b11.m4a"
+}
+],
+[
+"וָ־ before חֵצִי and רֶבַע in the time",
+{
+"he": "שָׁלוֹשׁ וָחֵצִי",
+"translit": "shalósh vachétzi",
+"en": "3:30",
+"audio": "40eb503111fc41325f984f9762efd22315d30fec.m4a"
+}
+],
+[
+"מִ־ before most letters",
+{
+"he": "מִדִּירָה",
+"translit": "midirá",
+"en": "from an apartment",
+"audio": "042e4deed5acc2b1cd2793a3bcc008ced7d8019a.m4a"
+}
+],
+[
+"מֵ־ before א, ה, ח, ע, ר",
+{
+"he": "מֵאִישׁ",
+"translit": "meísh",
+"en": "from a man",
+"audio": "f381c7f344f8256eba53f84847c5222e5b87fd47.m4a"
+}
+]
+]
+}
+],
+"cards": [
+"fc<hL5_qa*",
+"xRH;&O|V|+"
+]
+}
+]

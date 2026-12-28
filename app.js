@@ -22,7 +22,7 @@ const MARKS = /[֑-ׇֽֿׁׂׅׄ]/g;
 let SPELL = {}; // {voweled word: usual spelling} where dropping the marks isn't enough (שֻׁלְחָן -> שולחן)
 const HE_WORD = /[א-ת][א-ת\u0591-\u05bd\u05bf-\u05c7]*/g;
 const nq = s => SET.niqqud ? s : s.normalize('NFC').replace(HE_WORD, w => SPELL[w] ?? w).replace(MARKS, '');
-const HE_RUN = /[א-תיִ-ﭏ][֑-״יִ-ﭏ]*(?:[\s\-־'"׳״]+[א-תיִ-ﭏ][֑-״יִ-ﭏ]*)*/g;
+const HE_RUN = /(?:־[\u0591-\u05c7]*)?[א-תיִ-ﭏ][֑-״יִ-ﭏ]*(?:[\s\-־'"׳״]+[א-תיִ-ﭏ][֑-״יִ-ﭏ]*)*/g;
 const HE = t => `<span lang="he" dir="rtl">${esc(nq(String(t)))}</span>`;
 function heText(s) { // plain text -> escaped HTML with every Hebrew run in an RTL span
   s = String(s); let out = '', i = 0;
@@ -163,7 +163,9 @@ function renderCard(c, flipped) {
     const front = `<div class="structure">${f('Structure')}</div>`
       + (n ? `<a class="btn practice" href="#practice/${locate(c)}">✏️ Practice · ${n} questions</a>` : '');
     if (!flipped) return front;
+    const t = tableFor(c);
     return front + `<hr><div class="expl">${f('Explanation')}</div>`
+      + (t ? `<a class="btn practice see-table" href="#tables/${t.id}">📋 See table · ${esc(t.title)}</a>` : '')
       + example(c.f.ExampleHE, c.f.ExampleTranslit, c.f.ExampleEN, c.f.Audio);
   }
   const [first, ...rest] = c.f._order;
@@ -278,10 +280,35 @@ function drillView(d, key) {
   practiceView({ questions: t.questions, title: esc(t.title), back });
 }
 
+// ---------- reference tables (tables.json, made by pipeline/tables.py) ----------
+let TABLES = []; // { id, title, about, cards: [guids of the grammar cards that link to it], sections }
+const tableFor = c => TABLES.find(t => t.cards.includes(c.id));
+const tableRow = (href, icon, title, about) => `<li><a href="${href}"><span class="num">${icon}</span>`
+  + `<span class="name">${esc(title)}<small>${esc(about)}</small></span><span class="chev">›</span></a></li>`;
+function tablesView() {
+  $app.innerHTML = `
+    <header class="bar"><a class="icon" href="#" aria-label="Back">‹</a><h1>Tables</h1></header>
+    <ul class="list">${TABLES.map((t, i) => tableRow(`#tables/${t.id}`, i + 1, t.title, t.about)).join('')}</ul>`;
+}
+function tableView(t) {
+  const cell = c => typeof c === 'string' ? `<td class="lab">${heText(c)}</td>`
+    : `<td>${c.en ? `<span class="who">${esc(c.en)}</span>` : ''}${hasClip(c.audio) ? `<button class="hear" data-audio="${esc(c.audio)}">${formHtml(c)}</button>` : formHtml(c)}</td>`;
+  const section = s => `<section class="ref"><h2>${esc(s.title)}</h2>${s.note ? `<p>${sanitize(s.note)}</p>` : ''}`
+    + `<table class="conj n${s.cols.length}">${s.cols.some(Boolean) ? `<thead><tr>${s.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead>` : ''}`
+    + `<tbody>${s.rows.map(r => `<tr>${r.map(cell).join('')}</tr>`).join('')}</tbody></table>`
+    + (s.examples ? `<ul class="examples">${s.examples.map(x => `<li><span class="ex-he">${HE(x.he)}${sayBtn(x.audio)}</span><span class="translit">${esc(x.translit)}</span><span class="ex-en">${esc(x.en ?? '')}</span></li>`).join('')}</ul>` : '')
+    + '</section>';
+  $app.innerHTML = `
+    <header class="bar"><a class="icon" href="${S.from ?? '#tables'}" aria-label="Back">‹</a><h1>${esc(t.title)}</h1></header>
+    <p class="note">Tap a Hebrew word to hear it.</p>${t.sections.map(section).join('')}`;
+  bindAudio();
+}
+
 // ---------- views ----------
 function render() {
   const [view, a, b] = location.hash.slice(1).split('/');
-  S.flipped = false;
+  S.flipped = S.from === location.hash; // back from a table: the card is still open
+  if (view !== 'tables') S.from = null;
   scrollTo(0, 0);
   if (view === 'deck' && S.decks.has(a)) return deckView(S.decks.get(a));
   if (view === 'browse' && S.decks.has(a)) return cardView({ mode: 'browse', deck: S.decks.get(a), i: +b || 0 });
@@ -293,6 +320,7 @@ function render() {
   }
   if (view === 'topics' && S.decks.has(a) && TOPICS[a]) return topicsView(S.decks.get(a));
   if (view === 'drill' && S.decks.has(a) && TOPICS[a]) return drillView(S.decks.get(a), b);
+  if (view === 'tables' && TABLES.length) return TABLES.some(t => t.id === a) ? tableView(TABLES.find(t => t.id === a)) : tablesView();
   if (view === 'menu') return menuView();
   homeView();
 }
@@ -309,7 +337,7 @@ function homeView() {
       <a class="btn primary" href="#study/g${S.group}">Study</a>
       <p class="hint">Due reviews first, then up to ${NEW_PER_SESSION} new cards in course order.</p>
     </section>
-    <ul class="list">${g.decks.map(deckRow).join('')}</ul>`;
+    <ul class="list">${g.name === 'Grammar' && TABLES.length ? tableRow('#tables', '📋', 'Tables', TABLES.map(t => t.title).join(', ')) : ''}${g.decks.map(deckRow).join('')}</ul>`;
   $app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
     S.group = +b.dataset.g; localStorage.setItem('hebrew-a1-group', S.group); homeView();
   });
@@ -374,7 +402,8 @@ function cardView(o) {
   const go = d => { if (o.i + d >= 0 && o.i + d < n) location.replace(`#browse/${o.deck.id}/${o.i + d}`); };
   const flip = () => { if (!S.flipped) { S.flipped = true; cardView(o); } };
   $('#card').onclick = flip;
-  $app.querySelector('.practice')?.addEventListener('click', e => e.stopPropagation());
+  $app.querySelectorAll('.practice').forEach(a => a.addEventListener('click', e => e.stopPropagation()));
+  $app.querySelector('.see-table')?.addEventListener('click', () => { S.from = location.hash; });
   bindAudio();
   if (!f) $('[data-flip]').onclick = flip;
   $app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(+b.dataset.go));
@@ -479,9 +508,10 @@ function menuView() {
     return;
   }
   const list = url => fetch(url).then(r => r.ok ? r.json() : []).catch(() => []);
-  const [anim, audio, spell, topics] = await Promise.all(['anim/index.json', 'audio/index.json', 'spelling.json', 'practice/vocab.json'].map(list));
+  const [anim, audio, spell, topics, tables] = await Promise.all(['anim/index.json', 'audio/index.json', 'spelling.json', 'practice/vocab.json', 'tables.json'].map(list));
   SPELL = spell;
   TOPICS = topics;
+  TABLES = tables;
   ANIM = new Set(anim);
   AUDIO = new Set(Array.isArray(audio) ? audio : Object.values(audio)); // {spoken text: file} or [file]
   addEventListener('hashchange', render);

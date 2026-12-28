@@ -192,3 +192,24 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .fact [lang="he"], .expl [lang="he"], .block p [lang="he"], .feedback [lang="he"], .prompt [lang="he"] { font-size: 1.15em; }
 .fact .final { font-size: 34px; line-height: 1.1; font-weight: 500; }
 .opt[dir="rtl"] { text-align: right; }
+
+/* reference tables */
+.ref { margin: 12px 16px 0; padding: 16px 12px; background: var(--surface); border-radius: 16px; }
+.ref h2 { margin: 0 4px 4px; font-size: 18px; }
+.ref > p { margin: 0 4px 12px; font-size: 15px; color: var(--muted); }
+.ref .conj td, .ref .conj th { padding: 5px 1px; }
+.ref .conj [lang="he"] { font-size: 19px; }
+.ref .conj .translit { font-size: 13px; }
+.ref .conj .lab { font-size: 13px; color: var(--muted); }
+.ref .conj .lab [lang="he"] { font-size: 16px; color: var(--text); }
+.ref .n5 { width: calc(100% + 16px); margin: 0 -8px; }
+.ref .n5 th:first-child { width: 18%; }
+.ref .n5 .lab { font-size: 11.5px; }
+.ref .n5 [lang="he"] { font-size: 16px; }
+.ref .n5 .translit { font-size: 11.5px; letter-spacing: -.01em; }
+.hear { width: 100%; padding: 2px 0; }
+.hear:active { background: var(--accent-soft); border-radius: 8px; }
+.ref .examples { margin-top: 10px; padding: 0 4px; }
+.ref .examples li { flex-wrap: wrap; row-gap: 0; }
+.ref .examples .ex-he { flex: 1 0 100%; }
+@media (max-width: 380px) { .ref { margin-inline: 10px; } .ref .n5 .translit { font-size: 11px; } .ref .n5 [lang="he"] { font-size: 15px; } .ref .n5 .lab { font-size: 11px; } }
